@@ -31,24 +31,24 @@
 
   <!-- apps -->
   <project name="daedalus" path="apps/daedalus" revision="ps2" />
-  <project name="descent3" path="apps/descent3" revision="ps2" />
-  <project name="doom" path="apps/doom" revision="ps2" />
-  <project name="duke3d" path="apps/duke3d" revision="ps2" />
-  <project name="gamedata" path="apps/gamedata" revision="master" />
-  <project name="halflife" path="apps/halflife" revision="ps2" />
-  <project name="hexen2" path="apps/hexen2" revision="ps2" />
+  <project name="descent3" path="games/descent3" revision="ps2" />
+  <project name="doom" path="games/doom" revision="ps2" />
+  <project name="duke3d" path="games/duke3d" revision="ps2" />
+  <project name="gamedata" path="games/gamedata" revision="master" />
+  <project name="halflife" path="games/halflife" revision="ps2" />
+  <project name="hexen2" path="games/hexen2" revision="ps2" />
   <project name="mxboot" path="apps/mxboot" revision="master" />
   <project name="mxlink" path="apps/mxlink" revision="master" />
   <project name="mxos" path="apps/mxos" revision="master" />
   <project name="mxshell" path="apps/mxshell" revision="master" />
   <project name="neutrino" path="apps/neutrino" revision="master" />
   <project name="njemu" path="apps/njemu" revision="ps2" />
-  <project name="quake1" path="apps/quake1" revision="ps2" />
-  <project name="quake2" path="apps/quake2" revision="ps2" />
-  <project name="quake3" path="apps/quake3" revision="ps2" />
+  <project name="quake1" path="games/quake1" revision="ps2" />
+  <project name="quake2" path="games/quake2" revision="ps2" />
+  <project name="quake3" path="games/quake3" revision="ps2" />
   <project name="store" path="apps/mxstore" />
   <project name="llvm_bench" path="apps/llvm_bench" />
-  <project name="ptitSeb/Serious-Engine" path="apps/serioussam" remote="github" />
+  <project name="ptitSeb/Serious-Engine" path="games/serioussam" remote="github" />
 
   <!-- tools -->
   <project name="ps2homebrew/kelftool" path="tools/kelftool" remote="github" />

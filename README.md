@@ -24,7 +24,7 @@ The manifest's revision, the branch on the remote and the local branch have the 
 | Work in progress | the project's remote | a feature branch: pushed, merged into the manifest's branch, then deleted |
 
 - `repo sync` leaves a project on a detached HEAD. Before committing: `repo start <branch> <project>`
-  (`repo start master libs/maxsdk`, `repo start ps2 apps/doom`). The pre-commit hook refuses a commit on a
+  (`repo start master libs/maxsdk`, `repo start ps2 games/doom`). The pre-commit hook refuses a commit on a
   detached HEAD.
 - A branch that is worked on for a while (as neutrino's `maxsdk` before it goes into `master`) may be the
   manifest's revision meanwhile; it goes back to `master` when it is merged.
@@ -34,6 +34,6 @@ The manifest's revision, the branch on the remote and the local branch have the 
 
 Notes:
 - The LLVM extra worktrees (`toolchain/llvm/wt/*`) are not managed by `repo`: create them by hand.
-- Some projects (apps/model, apps/openlara, apps/pcsx, apps/procgen, libs/libmxm) have no remote yet and are not listed.
+- Some projects (apps/model, apps/pcsx, apps/procgen, games/openlara, libs/libmxm) have no remote yet and are not listed.
 - Projects follow a branch (usually `ps2` for ports, `master` for the rest), not a pinned commit.
   `repo manifest -r -o pinned.xml` records the exact commits of a workspace.

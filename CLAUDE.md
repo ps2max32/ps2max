@@ -5,12 +5,14 @@ LLVM based PS2 toolchain and SDK (maxsdk), and the projects built with it.
 # layout
 - `toolchain/llvm/` — LLVM with R5900/VU support, one worktree per role; see its CLAUDE.md.
 - `libs/` — maxsdk, libgl, libmxm, picolibc, zlib, lwip (each its own git repo; lwip: upstream at STABLE-2_2_1_RELEASE, used by maxsdk's `iop/tcpip/mxnet`).
-- `apps/` — projects built with maxsdk, plus `llvm_bench` (gcc vs clang).
+- `apps/` — programs built with maxsdk (the mx OS programs, emulators, tools), plus `llvm_bench` (gcc vs clang).
+- `games/` — the game ports built with maxsdk (doom, duke3d, quake1-3, hexen2, halflife, descent3,
+  serioussam, openlara) and `gamedata` (the store's game data).
 - `tools/` — PC-side tools: `tools/ps2client/` (our ps2client), kelftool.
 - `apps/mxos`, `apps/mxlink`, `apps/mxshell`, `apps/mxboot` — mx OS on the PS2, each its own repo (see "PS2 tools";
   the plan: `libs/maxsdk/docs/mx-os-apps-plan.md`).
 - `build/` — all build output (`build/toolchain/llvm/<role>`, `build/libs/...`, `build/apps/...`,
-  `build/apps/mxos`).
+  `build/games/...`, `build/apps/mxos`).
 
 # branches and repo
 - The workspace is a `repo` checkout of this manifest (`default.xml`); branch rules and how to commit
@@ -18,7 +20,7 @@ LLVM based PS2 toolchain and SDK (maxsdk), and the projects built with it.
 
 # building
 - `./build-all.sh` builds everything: `build-llvm.sh` (feature LLVM), `build-tools.sh` (ps2client, mxlink),
-  `build-libs.sh` (picolibc, maxsdk, libmxm), `build-apps.sh` (the maxsdk apps).
+  `build-libs.sh` (picolibc, maxsdk, libmxm), `build-apps.sh` (the maxsdk apps and games).
 - `source envsetup.sh` exports the paths (`PS2MAX`, `PS2MAX_LLVM_SRC`, `PS2MAX_LLVM_BIN`, `PS2MAX_IRX`, ...)
   and puts the feature clang and ps2client on PATH. The Makefiles have the same defaults, so it is optional.
 - The feature LLVM is used from its build dir (`build/toolchain/llvm/feature/bin`); nothing is installed.
