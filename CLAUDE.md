@@ -7,7 +7,7 @@ LLVM based PS2 toolchain and SDK (maxsdk), and the projects built with it.
 - `libs/` — maxsdk, libgl, libmxm, picolibc, zlib, lwip (each its own git repo; lwip: upstream at STABLE-2_2_1_RELEASE, used by maxsdk's `iop/tcpip/mxnet`).
 - `apps/` — programs built with maxsdk (the mx OS programs, emulators, tools), plus `llvm_bench` (gcc vs clang).
 - `games/` — the game ports built with maxsdk (doom, duke3d, quake1-3, hexen2, halflife, descent3,
-  serioussam, openlara) and `gamedata` (the store's game data).
+  serioussam, openlara, jediacademy) and `gamedata` (the store's game data).
 - `tools/` — PC-side tools: `tools/ps2client/` (our ps2client), kelftool.
 - `apps/mxos`, `apps/mxlink`, `apps/mxshell`, `apps/mxboot` — mx OS on the PS2, each its own repo (see "PS2 tools";
   the plan: `libs/maxsdk/docs/mx-os-apps-plan.md`).
