@@ -38,6 +38,7 @@
   <project name="halflife" path="games/halflife" revision="ps2" />
   <project name="hexen2" path="games/hexen2" revision="ps2" />
   <project name="OpenJK" path="games/jediacademy" revision="ps2" />
+  <project name="jellyfin" path="apps/jellyfin" revision="master" />
   <project name="mxboot" path="apps/mxboot" revision="master" />
   <project name="mxlink" path="apps/mxlink" revision="master" />
   <project name="mxos" path="apps/mxos" revision="master" />
