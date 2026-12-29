@@ -55,7 +55,7 @@ Any change to how programs run (loader, kernel services, memory map, paths, pad 
   ps2link's IOP module and the app MXLINK.ELF, a service), `apps/mxshell` (the shell, MXSHELL.ELF: MXSHELL2, the Penumbra shell on libgl; the first shell is its branch `mxshell1`):
   `origin` ps2max32/mxos, ps2max32/mxlink, ps2max32/mxshell (public, our own repos: commit to master).
   `apps/mxboot` (the boot program, in `mc0:/MXBOOT/`): `origin` ps2max32/mxboot (public, since 2026-11-10).
-- `tools/ps2client`: host side (`origin` rickgaiser/ps2client, `upstream` ps2dev/ps2client).
+- `tools/ps2client`: host side (`ps2max32` ps2max32/ps2client, our branch `mxos`; `upstream` ps2dev/ps2client).
   Build: `make -C tools/ps2client` -> tools/ps2client/bin/ps2client.
 - **The PS2 boots mxboot** (`apps/mxboot`, since 2026-11-07) from the memory card in slot 1: phase 1 (the
   system update KELF) starts `mc0:/MXBOOT/MXBOOT.ELF`, which starts what `mc0:/MXBOOT/BOOT.CFG` names:
@@ -124,5 +124,5 @@ Any change to how programs run (loader, kernel services, memory map, paths, pad 
 - The PS2 autoboots the kernel from its memory card; a rebuilt MXKERNEL.ELF (or MXLINK.ELF, the app) only takes
   effect after it is installed there. Ask the user before relying on a kernel or host link change.
 - ps2client, ps2link: keep master equal to ps2dev master (`git fetch upstream`, fast-forward,
-  `gh repo sync rickgaiser/<repo> -b master`); do our changes on branches. No commits or pushes without my
+  `gh repo sync <owner>/<repo> -b master`, owner ps2max32 for ps2client, rickgaiser for ps2link); do our changes on branches. No commits or pushes without my
   approval.

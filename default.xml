@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
   <remote name="ps2max32" fetch="https://github.com/ps2max32/" />
-  <remote name="rickgaiser" fetch="https://github.com/rickgaiser/" />
   <remote name="github" fetch="https://github.com/" />
   <default remote="ps2max32" revision="master" sync-j="4" />
 
@@ -54,7 +53,7 @@
 
   <!-- tools -->
   <project name="ps2homebrew/kelftool" path="tools/kelftool" remote="github" />
-  <project name="ps2client" path="tools/ps2client" remote="rickgaiser" revision="mxos" />
+  <project name="ps2client" path="tools/ps2client" revision="mxos" />
 
   <project name="docker" path="docker" revision="main" />
 </manifest>
