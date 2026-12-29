@@ -108,7 +108,7 @@ Any change to how programs run (loader, kernel services, memory map, paths, pad 
   fio-write-stream. Build (needs ps2dev's envsetup.sh): `make -C ../ps2dev/tools/ps2link` -> bin/PS2LINK.ELF.
 - The ps2-hw-test skill and `bench.sh run` use tools/ps2client/bin/ps2client, not ps2dev's.
   Never run `ps2client` directly for test runs; use the skill's runner (it takes the PS2 lock).
-- Our ps2client additions: `status` (see mxlink), `serve` (files for the fast path alone, UDP 18197; it also runs beside execee and listen, off with PS2CLIENT_NO_FAST; branch fast-path), `ping` (is the kernel's host link up; EE side included), `-e <marker>` (exit at a console line
+- Our ps2client additions: `status` (see mxlink), `serve` (files for the fast path alone, UDP 18197; it also runs beside execee and listen, off with PS2CLIENT_NO_FAST; branch mxos), `ping` (is the kernel's host link up; EE side included), `-e <marker>` (exit at a console line
   containing it, exit status = its `status=N`), real exit statuses (64 usage, 69 not answering, 74 the loader
   closed the connection, 75 console port in use, 124 idle timeout before the marker), errors on stderr.
   Run `ps2client` without arguments for the list.

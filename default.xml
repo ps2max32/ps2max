@@ -54,7 +54,7 @@
 
   <!-- tools -->
   <project name="ps2homebrew/kelftool" path="tools/kelftool" remote="github" />
-  <project name="ps2client" path="tools/ps2client" remote="rickgaiser" revision="fast-path" />
+  <project name="ps2client" path="tools/ps2client" remote="rickgaiser" revision="mxos" />
 
   <project name="docker" path="docker" revision="main" />
 </manifest>
